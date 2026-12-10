@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Ask a question
+    url: https://github.com/BurningstormStudios/BSGameLib-issues/discussions
+    about: Questions, help getting something working, or not sure it's a bug.
+  - name: Documentation
+    url: https://docs.burningstormstudios.com/
+    about: Guides, API reference, troubleshooting and the changelog.

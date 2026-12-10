@@ -1,0 +1,88 @@
+name: Bug report
+description: Something in BSGameLib doesn't work as it should.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting it. The more exact the steps, the faster it gets fixed. For a security
+        problem, don't use this form: see SECURITY.md.
+  - type: dropdown
+    id: package
+    attributes:
+      label: Package
+      description: The package the problem is in. Choose more than one if you need to.
+      multiple: true
+      options:
+        - BSGameLib.Game
+        - BSGameLib.UI
+        - BSGameLib.Game.ShaderCompiler
+        - BSGameLib.Networking
+        - BSGameLib.Server
+        - BSGameLib.Chat
+        - BSGameLib.Core
+        - BSGameLib.Sdl3.Interop
+        - BSGameLib.Sdl3.Native
+        - BSGameLib.MoltenVK.Native
+        - BSGameLib.MsQuic.Native
+        - Not sure
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      description: The package version, as in your project file.
+      placeholder: 1.0.123-preview
+    validations:
+      required: true
+  - type: dropdown
+    id: os
+    attributes:
+      label: Operating system
+      multiple: true
+      options:
+        - Windows
+        - Linux
+        - macOS
+        - Other
+    validations:
+      required: true
+  - type: dropdown
+    id: renderer
+    attributes:
+      label: Renderer
+      description: For a problem that shows on screen.
+      options:
+        - Vulkan
+        - OpenGL
+        - Both
+        - Doesn't apply
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened
+      description: What you saw. Paste any exception and its stack trace, or the log.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What you expected
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: How to make it happen
+      description: The steps, and the smallest code or view file that shows it.
+      placeholder: |
+        1. ...
+        2. ...
+    validations:
+      required: true
+  - type: textarea
+    id: more
+    attributes:
+      label: Anything else
+      description: .NET version, GPU and driver, how the game was published, whether it worked in an earlier version.
